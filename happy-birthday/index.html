@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Bhai 🎉</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:'Segoe UI',Arial,sans-serif;text-align:center;color:#5a2b14;
+background:radial-gradient(circle at top,#fff9d8,#ffd9a8 45%,#ffbfcf);overflow-x:hidden}
+.bunting{position:fixed;top:0;left:0;width:100%;display:flex;justify-content:space-around;font-size:clamp(25px,5vw,48px);z-index:0;pointer-events:none}
+.bunting span{animation:bob 2.5s ease-in-out infinite alternate}.bunting span:nth-child(even){animation-delay:.8s}
+@keyframes bob{to{transform:translateY(16px) rotate(8deg)}}
+main{position:relative;z-index:1;max-width:850px;margin:35px auto;padding:18px}
+.card{padding:28px 20px;background:#ffffffdf;border:3px solid #ffbd42;border-radius:30px;box-shadow:0 15px 40px #873d2830}
+.om{font-size:2rem;color:#9a2a19}
+h1{font-size:clamp(2.5rem,7vw,4.8rem);margin:8px 0;color:#c02e25;text-shadow:2px 3px #ffe4a2}
+h2{color:#8b2d7e}
+p{font-size:1.2rem;line-height:1.7}
+.ganpati{width:min(430px,90%);height:390px;object-fit:cover;object-position:center;border-radius:22px;border:6px solid #ffd46c;box-shadow:0 8px 25px #a85d2d35;margin:18px auto}
+.cake{font-size:85px;margin:10px}
+.ribbon{display:inline-block;background:linear-gradient(90deg,#8b279c,#c03c80);color:white;padding:14px 25px;border-radius:40px;font-size:1.25rem;font-weight:900;letter-spacing:2px}
+button{background:#e74336;color:white;border:0;padding:15px 25px;border-radius:35px;font-size:1.05rem;font-weight:bold;cursor:pointer;box-shadow:0 5px #a62c24;margin:15px}
+button:hover{transform:translateY(-2px)}
+footer{font-size:1.3rem;color:#a04422;margin-top:18px}
+.confetti{position:fixed;top:-30px;z-index:5;animation:fall 3s linear forwards;pointer-events:none}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:.15}}
+@media(max-width:500px){main{padding:10px;margin:20px auto}.card{padding:20px 12px}.ganpati{height:300px}}
+</style>
+</head>
+<body>
+<div class="bunting"><span>🎈</span><span>🌸</span><span>🎊</span><span>🌼</span><span>🎈</span></div>
+<main><section class="card">
+<div class="om">🙏 गणपती बाप्पा मोरया 🙏</div>
+<h1>Happy Birthday Bhai!</h1>
+<p>श्रीमंत दगडूशेठ हलवाई गणपती बाप्पाच्या आशीर्वादाने ❤️</p>
+<img class="ganpati" src="https://app.dagdushethganpati.com/uploads/eseva/f0a9aeeedd11e6018970bf5b29017fc7.jpeg" alt="Shrimant Dagdusheth Halwai Ganpati Bappa"
+onerror="this.onerror=null;this.src='https://www.dagdushethganpati.com/files/30xmmvxubdae1cjx3pch/Dagdushethganpati24march26.png';">
+<p>बाप्पा तुझ्या आयुष्यात सुख, समृद्धी, आरोग्य आणि यश भरभरून देवो!<br>
+May every day bring you happiness, success and blessings.</p>
+<div style="font-size:2rem">🎉 🎁 🌺 🎊 🌺 🎁 🎉</div>
+<div class="cake">🎂</div>
+<div class="ribbon">DevOps Insiders</div>
+<h2>Many Many Happy Returns of the Day, Bhai! 🥳</h2>
+<footer>🌺 Ganpati Bappa Morya! 🌺</footer>
+<button onclick="party()">🎊 Click for Birthday Celebration 🎊</button>
+</section></main>
+<script>
+function party(){
+ const e=['🎉','🎊','🌸','🎈','✨','🌼','❤️','🙏'];
+ for(let i=0;i<90;i++){let x=document.createElement('span');x.className='confetti';x.textContent=e[Math.floor(Math.random()*e.length)];x.style.left=Math.random()*100+'vw';x.style.fontSize=(20+Math.random()*28)+'px';x.style.animationDuration=(2+Math.random()*3)+'s';document.body.appendChild(x);setTimeout(()=>x.remove(),5200)}
+}
+</script>
+</body>
+</html>
